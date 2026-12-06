@@ -1,10 +1,10 @@
-# Actionable One-Word Domains (~2,770,000)
+# Actionable One-Word Domains (~2,850,000)
 
 **Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_actionnable_oneword_domains&utm_content=top_home).
 
 1,000 real actionable one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/actionable) holds ~2,770,000 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/actionable) holds ~2,850,000 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
 
 Live page: [unique.domains/domains/actionable](https://unique.domains/domains/actionable?utm_source=github&utm_medium=referral&utm_campaign=repo_actionnable_oneword_domains&utm_content=top_page)
 
@@ -36,7 +36,6 @@ The first 20 names of the file in alphabetical order.
 | ack.miami         | premium   | $47.20         | $21.24        | low    | 3      |
 | acronym.exposed   | available | $17.80         | $17.80        | low    | 7      |
 | acronymise.red    | available | $8.48          | $18.83        | low    | 10     |
-| adapt.salon       | available | $44.20         | $44.20        | low    | 5      |
 | addulce.broker    | available | $10.55         | $29.18        | low    | 7      |
 | admin.software    | premium   | $2,750         | $2,750        | low    | 5      |
 | aduance.vip       | available | $3.82          | $4.90         | low    | 7      |
@@ -50,6 +49,7 @@ The first 20 names of the file in alphabetical order.
 | amalgamate.cc     | available | $4.19          | $9.99         | low    | 10     |
 | ambition.hamburg  | available | $69.98         | $73.98        | low    | 8      |
 | amplify.space     | premium   | $1,000.20      | —             | low    | 7      |
+| analyse.tel       | available | $9.76          | $9.76         | low    | 7      |
 
 ## What is in the data
 
@@ -68,7 +68,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the ~2,770,000 names in the live list today.
+- The files hold 1,000 rows of the ~2,850,000 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 - The live count marked with a tilde is estimated from a 2 percent page sample of the catalog and rounded to three significant digits; it moves between nights. The rows in the files are real rows.
@@ -110,6 +110,7 @@ One-word domains by ending:
 - [.now](https://github.com/UniqueDomains/now-oneword-domains), [page](https://unique.domains/tld/now?utm_source=github&utm_medium=referral&utm_campaign=repo_actionnable_oneword_domains&utm_content=related_tld_page)
 - [.org](https://github.com/UniqueDomains/org-oneword-domains), [page](https://unique.domains/tld/org?utm_source=github&utm_medium=referral&utm_campaign=repo_actionnable_oneword_domains&utm_content=related_tld_page)
 - [.sh](https://github.com/UniqueDomains/sh-oneword-domains), [page](https://unique.domains/tld/sh?utm_source=github&utm_medium=referral&utm_campaign=repo_actionnable_oneword_domains&utm_content=related_tld_page)
+- [.si](https://github.com/UniqueDomains/si-oneword-domains), [page](https://unique.domains/tld/si?utm_source=github&utm_medium=referral&utm_campaign=repo_actionnable_oneword_domains&utm_content=related_tld_page)
 - [.to](https://github.com/UniqueDomains/to-oneword-domains), [page](https://unique.domains/tld/to?utm_source=github&utm_medium=referral&utm_campaign=repo_actionnable_oneword_domains&utm_content=related_tld_page)
 - [.tv](https://github.com/UniqueDomains/tv-oneword-domains), [page](https://unique.domains/tld/tv?utm_source=github&utm_medium=referral&utm_campaign=repo_actionnable_oneword_domains&utm_content=related_tld_page)
 - [.uk](https://github.com/UniqueDomains/uk-oneword-domains), [page](https://unique.domains/tld/uk?utm_source=github&utm_medium=referral&utm_campaign=repo_actionnable_oneword_domains&utm_content=related_tld_page)
