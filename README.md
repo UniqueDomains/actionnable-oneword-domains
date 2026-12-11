@@ -1,10 +1,10 @@
-# Actionable One-Word Domains (~3,120,000)
+# Actionable One-Word Domains (~3,110,000)
 
 **Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_actionnable_oneword_domains&utm_content=top_home).
 
 1,000 real actionable one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/actionable) holds ~3,120,000 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/actionable) holds ~3,110,000 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
 
 Live page: [unique.domains/domains/actionable](https://unique.domains/domains/actionable?utm_source=github&utm_medium=referral&utm_campaign=repo_actionnable_oneword_domains&utm_content=top_page)
 
@@ -41,15 +41,15 @@ The first 20 names of the file in alphabetical order.
 | aduance.vip       | available | $3.82          | $4.90         | low    | 7      |
 | advertise.talk    | premium   | $153.60        | $153.60       | low    | 9      |
 | affiliate.gripe   | available | $5.57          | $5.57         | low    | 9      |
+| affright.store    | available | $0.98          | $44.48        | low    | 8      |
 | agitate.recipes   | available | $6.64          | $70.84        | low    | 7      |
 | alleviate.organic | available | $17            | —             | low    | 9      |
+| allocute.io       | available | $37.49         | $69.99        | low    | 8      |
 | allude.shoes      | available | $31.25         | $51.95        | low    | 6      |
 | amalgamate.cc     | available | $4.19          | $9.99         | low    | 10     |
 | ambition.hamburg  | available | $69.98         | $73.98        | low    | 8      |
 | amplify.space     | premium   | $1,000.20      | —             | low    | 7      |
 | analyse.tel       | available | $9.76          | $9.76         | low    | 7      |
-| analyze.date      | premium   | $330           | $55           | medium | 7      |
-| anatomise.ceo     | available | $100.20        | $100.20       | low    | 9      |
 
 ## What is in the data
 
@@ -68,7 +68,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the ~3,120,000 names in the live list today.
+- The files hold 1,000 rows of the ~3,110,000 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 - The live count marked with a tilde is estimated from a 2 percent page sample of the catalog and rounded to three significant digits; it moves between nights. The rows in the files are real rows.
