@@ -1,10 +1,10 @@
-# Actionable One-Word Domains (~3,400,000)
+# Actionable One-Word Domains (~3,390,000)
 
 **Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_actionnable_oneword_domains&utm_content=top_home).
 
 1,000 real actionable one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/actionable) holds ~3,400,000 names; the file is a sample of it, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/actionable) holds ~3,390,000 names; the file is a sample of it, in the list's own neutral order, not a ranking.
 
 Live page: [unique.domains/domains/actionable](https://unique.domains/domains/actionable?utm_source=github&utm_medium=referral&utm_campaign=repo_actionnable_oneword_domains&utm_content=top_page)
 
@@ -49,7 +49,7 @@ The first 20 names of the file in alphabetical order.
 | ambition.hamburg  | available | $69.98         | $73.98        | medium | 8      |
 | anastamose.ac     | available | $27.50         | $49.50        | low    | 10     |
 | anatomise.ceo     | available | $100.20        | $100.20       | low    | 9      |
-| annotate.viajes   | available | $99.99         | $99.99        | low    | 8      |
+| anhele.sbs        | available | $0.97          | $15.73        | low    | 6      |
 
 ## What is in the data
 
@@ -68,7 +68,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the ~3,400,000 names in the live list.
+- The files hold 1,000 rows of the ~3,390,000 names in the live list.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 - The live count marked with a tilde is estimated from a 2 percent page sample of the catalog and rounded to three significant digits; it moves between nights. The rows in the files are real rows.
