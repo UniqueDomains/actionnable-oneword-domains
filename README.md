@@ -1,10 +1,10 @@
-# Actionable One-Word Domains (~3,460,000)
+# Actionable One-Word Domains (~3,450,000)
 
 **Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_actionnable_oneword_domains&utm_content=top_home).
 
 1,000 real actionable one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/actionable) holds ~3,460,000 names; the file is a sample of it, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/actionable) holds ~3,450,000 names; the file is a sample of it, in the list's own neutral order, not a ranking.
 
 Live page: [unique.domains/domains/actionable](https://unique.domains/domains/actionable?utm_source=github&utm_medium=referral&utm_campaign=repo_actionnable_oneword_domains&utm_content=top_page)
 
@@ -32,13 +32,13 @@ The first 20 names of the file in alphabetical order.
 | ----------------- | --------- | -------------- | ------------- | ------ | ------ |
 | aah.properties    | available | $6.10          | $32.21        | low    | 3      |
 | ack.miami         | premium   | $47.20         | $21.24        | low    | 3      |
-| acronym.exposed   | available | $17.80         | $17.80        | low    | 7      |
+| acronym.exposed   | available | $17.80         | $17.80        | medium | 7      |
 | acronymise.red    | available | $8.48          | $18.83        | low    | 10     |
 | addulce.broker    | available | $10.55         | $29.18        | low    | 7      |
 | admin.software    | premium   | $2,750         | $2,750        | low    | 5      |
 | aduance.vip       | available | $3.82          | $4.90         | low    | 7      |
 | advertise.talk    | premium   | $153.60        | $153.60       | low    | 9      |
-| affiliate.gripe   | available | $5.57          | $5.57         | low    | 9      |
+| affiliate.gripe   | available | $6.99          | $6.99         | medium | 9      |
 | affright.store    | available | $0.98          | $44.48        | low    | 8      |
 | agitate.recipes   | available | $6.64          | $70.84        | low    | 7      |
 | alleviate.organic | available | $17            | —             | low    | 9      |
@@ -68,7 +68,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the ~3,460,000 names in the live list.
+- The files hold 1,000 rows of the ~3,450,000 names in the live list.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 - The live count marked with a tilde is estimated from a 2 percent page sample of the catalog and rounded to three significant digits; it moves between nights. The rows in the files are real rows.
